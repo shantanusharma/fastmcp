@@ -1,7 +1,7 @@
 {
  "schema": "fastmcp-pbt-coverage/1",
- "generated_at": "2026-12-13T04:36:56+00:00",
- "source_commit": "b141a8d256f62dd42b6b5a2944dfed362f9fec5a",
+ "generated_at": "2026-12-14T08:55:34+00:00",
+ "source_commit": "bfec79100f4ffd5b2389a5136615ea1a377d3034",
  "suite": {
   "status": "passed",
   "pytest_exit_code": 0,
@@ -150,7 +150,7 @@
    "module": "fastmcp.apps.config",
    "path": "fastmcp_slim/fastmcp/apps/config.py",
    "public": true,
-   "statements": 33,
+   "statements": 43,
    "hit": 0,
    "functions": 4,
    "functions_hit": 0,
@@ -164,7 +164,7 @@
     {
      "name": "PrefabAppConfig",
      "kind": "class",
-     "statements": 13,
+     "statements": 23,
      "hit": 0
     },
     {
@@ -328,9 +328,9 @@
    "module": "fastmcp.cli.cli",
    "path": "fastmcp_slim/fastmcp/cli/cli.py",
    "public": false,
-   "statements": 315,
+   "statements": 328,
    "hit": 0,
-   "functions": 9,
+   "functions": 11,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -1813,10 +1813,10 @@
    "module": "fastmcp.resources.template",
    "path": "fastmcp_slim/fastmcp/resources/template.py",
    "public": true,
-   "statements": 312,
-   "hit": 241,
-   "functions": 34,
-   "functions_hit": 26,
+   "statements": 326,
+   "hit": 254,
+   "functions": 35,
+   "functions_hit": 27,
    "symbols": [
     {
      "name": "ResourceTemplate",
@@ -1836,7 +1836,7 @@
    "module": "fastmcp.resources.types",
    "path": "fastmcp_slim/fastmcp/resources/types.py",
    "public": true,
-   "statements": 41,
+   "statements": 43,
    "hit": 0,
    "functions": 11,
    "functions_hit": 0,
@@ -1856,7 +1856,7 @@
     {
      "name": "HttpResource",
      "kind": "class",
-     "statements": 4,
+     "statements": 6,
      "hit": 0
     },
     {
@@ -2066,7 +2066,7 @@
    "module": "fastmcp.server.auth.oauth_proxy.proxy",
    "path": "fastmcp_slim/fastmcp/server/auth/oauth_proxy/proxy.py",
    "public": true,
-   "statements": 773,
+   "statements": 776,
    "hit": 272,
    "functions": 40,
    "functions_hit": 20,
@@ -2074,7 +2074,7 @@
     {
      "name": "OAuthProxy",
      "kind": "class",
-     "statements": 751,
+     "statements": 754,
      "hit": 272
     }
    ],
@@ -2840,9 +2840,9 @@
    "module": "fastmcp.server.http",
    "path": "fastmcp_slim/fastmcp/server/http.py",
    "public": false,
-   "statements": 250,
+   "statements": 257,
    "hit": 0,
-   "functions": 36,
+   "functions": 37,
    "functions_hit": 0,
    "symbols": [],
    "tests": 0,
@@ -3541,7 +3541,7 @@
    "module": "fastmcp.server.providers.openapi.components",
    "path": "fastmcp_slim/fastmcp/server/providers/openapi/components.py",
    "public": true,
-   "statements": 156,
+   "statements": 158,
    "hit": 39,
    "functions": 17,
    "functions_hit": 7,
@@ -3561,7 +3561,7 @@
     {
      "name": "OpenAPITool",
      "kind": "class",
-     "statements": 39,
+     "statements": 41,
      "hit": 25
     }
    ],
@@ -3646,7 +3646,7 @@
    "module": "fastmcp.server.providers.prefab_synthesis",
    "path": "fastmcp_slim/fastmcp/server/providers/prefab_synthesis.py",
    "public": false,
-   "statements": 152,
+   "statements": 158,
    "hit": 26,
    "functions": 11,
    "functions_hit": 4,
@@ -3850,8 +3850,8 @@
    "module": "fastmcp.server.sessions",
    "path": "fastmcp_slim/fastmcp/server/sessions.py",
    "public": true,
-   "statements": 102,
-   "hit": 20,
+   "statements": 105,
+   "hit": 23,
    "functions": 29,
    "functions_hit": 3,
    "symbols": [
@@ -5010,10 +5010,10 @@
    "module": "fastmcp.utilities.openapi.director",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/director.py",
    "public": false,
-   "statements": 389,
-   "hit": 205,
-   "functions": 26,
-   "functions_hit": 16,
+   "statements": 408,
+   "hit": 217,
+   "functions": 27,
+   "functions_hit": 19,
    "symbols": [],
    "tests": 2,
    "test_ids": [
@@ -5037,10 +5037,10 @@
    "module": "fastmcp.utilities.openapi.json_schema_converter",
    "path": "fastmcp_slim/fastmcp/utilities/openapi/json_schema_converter.py",
    "public": false,
-   "statements": 140,
+   "statements": 142,
    "hit": 25,
-   "functions": 13,
-   "functions_hit": 5,
+   "functions": 14,
+   "functions_hit": 6,
    "symbols": [],
    "tests": 2,
    "test_ids": [
